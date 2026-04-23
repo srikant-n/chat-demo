@@ -1,0 +1,33 @@
+{
+  "name": "chat-demo-server",
+  "version": "1.0.0",
+  "description": "Node.js server for a chat demo",
+  "keywords": [
+    "mern",
+    "chat",
+    "node",
+    "express",
+    "mongodb"
+  ],
+  "license": "ISC",
+  "author": "Srikant",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "^7.1.0",
+    "mongoose": "^9.1.6",
+    "nodemon": "^3.1.11"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0"
+  }
+}
